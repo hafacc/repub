@@ -36,7 +36,7 @@
         "react": "^19.3.1",
         "react-dom": "^19.3.1",
         "react-dropzone": "^20.2.1",
-        "rmapi-js": "^14.4.0",
+        "rmapi-js": "^14.4.3",
         "teapub": "^4.1.0",
         "uuid": "^14.0.3",
         "yargs": "^18.2.0",
@@ -501,7 +501,7 @@
 
     "resolve-from": ["resolve-from@4.0.0", "", {}, "sha512-pb/MYmXstAkysRFx8piNI1tGFNQIFA3vkE3Gq4EuA1dF6gHp/+vgZqsCGJapvy8N3Q+4o7FwvquPJcnZ7RYy4g=="],
 
-    "rmapi-js": ["rmapi-js@14.4.0", "", { "dependencies": { "core-js": "^3.50.0", "crc-32": "^1.2.2", "jszip": "^3.10.1", "uuid": "^14.0.2", "zod": "^4.4.3" } }, "sha512-RWjbLrCx3nhJ2eZEjVVo4xrVLRiQbInoltXggQ4uAlxAKDQ1gtnuBoe+GHHhgzHnqniAt2M2/daTxQkErJLCRQ=="],
+    "rmapi-js": ["rmapi-js@14.4.3", "", { "dependencies": { "core-js": "^3.50.0", "crc-32": "^1.2.2", "jszip": "^3.10.1", "uuid": "^14.0.2", "zod": "^4.4.3" } }, "sha512-k2LBRf4G0vULnAOFGrGSsX4JzphvchgC5XQi8PPy4XszT1NBkkEUdqBG4GVcog68ojoVz9AkZsD3XwOpmef5lg=="],
 
     "sade": ["sade@1.8.1", "", { "dependencies": { "mri": "^1.1.0" } }, "sha512-xal3CZX1Xlo/k4ApwCFrHVACi9fBqJ7V+mwhBsuf/1IOKbBy098Fex+Wa/5QMubw09pSZ/u8EY8PWgevJsXp1A=="],
 
