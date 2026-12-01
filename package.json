@@ -55,7 +55,7 @@
     "yargs": "^18.2.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.4",
+    "@biomejs/biome": "^2.6.9",
     "@types/base64-js": "^1.5.0",
     "@types/bun": "^1.4.5",
     "@types/chrome": "^0.3.7",
