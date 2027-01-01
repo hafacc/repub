@@ -36,7 +36,7 @@
     "base64-js": "^1.5.1",
     "codemirror": "^6.0.2",
     "css-tree": "^3.2.1",
-    "d3-ease": "^3.0.1",
+    "d3-ease": "^3.0.2",
     "d3-timer": "^3.0.2",
     "defuddle": "^0.19.13",
     "entities": "^9.0.0",
